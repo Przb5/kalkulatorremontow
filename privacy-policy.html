@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Polityka Prywatności — Kalkulator Remontów</title>
+    <title>Polityka Prywatności — AI Kalkulator Remontów</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f5; color: #333; }
@@ -27,13 +27,13 @@
     </div>
     <div class="content">
         <div class="card">
-            <p class="date">Ostatnia aktualizacja: 18 marca 2026</p>
+            <p class="date">Ostatnia aktualizacja: 25 marca 2026</p>
 
             <h2>1. Informacje ogólne</h2>
-            <p>Aplikacja Kalkulator Remontów (dalej: „Aplikacja") szanuje prywatność swoich użytkowników. Niniejsza Polityka Prywatności opisuje, w jaki sposób zbieramy, wykorzystujemy i chronimy dane użytkowników.</p>
+            <p>Aplikacja AI Kalkulator Remontów (dalej: „Aplikacja") szanuje prywatność swoich użytkowników. Niniejsza Polityka Prywatności opisuje, w jaki sposób zbieramy, wykorzystujemy i chronimy dane użytkowników.</p>
 
             <h2>2. Jakie dane zbieramy</h2>
-            <p>Aplikacja przechowuje dane wyłącznie lokalnie na urządzeniu użytkownika. Są to:</p>
+            <p>Aplikacja przechowuje dane lokalnie na urządzeniu użytkownika:</p>
             <ul>
                 <li>Dane projektów remontowych (nazwy, adresy, kalkulacje)</li>
                 <li>Zdjęcia dodane przez użytkownika do projektów</li>
@@ -43,40 +43,59 @@
             <p>Nie zbieramy danych osobowych takich jak imię, nazwisko, adres e-mail ani numer telefonu.</p>
 
             <h2>3. Przechowywanie danych</h2>
-            <p>Wszystkie dane są przechowywane lokalnie na urządzeniu użytkownika przy użyciu technologii SwiftData (Apple). Dane nie są przesyłane na żadne serwery zewnętrzne.</p>
+            <p>Dane projektów są przechowywane lokalnie na urządzeniu użytkownika przy użyciu technologii SwiftData (Apple). Dane projektów nie są przesyłane na serwery zewnętrzne.</p>
             <p>Funkcja kopii zapasowej umożliwia eksport danych do pliku JSON, który użytkownik może udostępnić według własnego uznania.</p>
 
-            <h2>4. Usługi zewnętrzne</h2>
+            <h2>4. Funkcje AI</h2>
+            <p>Aplikacja oferuje funkcje oparte na sztucznej inteligencji (AI Kosztorys, AI Harmonogram, AI Inspektor, AI Negocjator, Czat AI). Korzystanie z tych funkcji wymaga przesłania danych na nasz serwer pośredniczący:</p>
+            <ul>
+                <li><strong>Tekst zapytań</strong> — treść pytań i opisów pomieszczeń wpisanych przez użytkownika</li>
+                <li><strong>Zdjęcia</strong> — zdjęcia przesłane do analizy przez AI Inspektora lub AI Negocjatora</li>
+                <li><strong>Identyfikator urządzenia</strong> — anonimowy identyfikator służący do limitowania zapytań</li>
+            </ul>
+            <p>Dane te są przetwarzane w celu wygenerowania odpowiedzi AI i nie są przechowywane na serwerze dłużej niż jest to konieczne do obsługi zapytania. Nie wykorzystujemy tych danych do trenowania modeli AI.</p>
+
+            <h2>5. Usługi zewnętrzne</h2>
             <p>Aplikacja korzysta z następujących usług zewnętrznych:</p>
             <ul>
-                <li><strong>Apple App Store / StoreKit</strong> — do obsługi zakupów w aplikacji (wersja Premium)</li>
-                <li><strong>RevenueCat</strong> — do zarządzania subskrypcjami i zakupami</li>
+                <li><strong>Apple App Store / StoreKit</strong> — do obsługi zakupów i subskrypcji w aplikacji</li>
+                <li><strong>RevenueCat</strong> — do zarządzania subskrypcjami</li>
+                <li><strong>Anthropic Claude API</strong> — do przetwarzania zapytań AI (przez nasz serwer pośredniczący)</li>
             </ul>
             <p>Te usługi mogą zbierać anonimowe dane analityczne zgodnie z ich własnymi politykami prywatności.</p>
 
-            <h2>5. Zakupy w aplikacji</h2>
-            <p>Zakupy Premium są przetwarzane przez Apple App Store. Nie mamy dostępu do danych płatniczych użytkownika. Wszystkie transakcje są obsługiwane bezpośrednio przez Apple.</p>
+            <h2>6. Subskrypcja Premium</h2>
+            <ul>
+                <li>Subskrypcja Premium kosztuje <strong>39,99 zł miesięcznie</strong></li>
+                <li>Płatność jest pobierana z konta iTunes po potwierdzeniu zakupu</li>
+                <li>Subskrypcja <strong>odnawia się automatycznie</strong>, chyba że zostanie anulowana co najmniej 24 godziny przed końcem bieżącego okresu</li>
+                <li>Konto zostanie obciążone za odnowienie w ciągu 24 godzin przed końcem bieżącego okresu</li>
+                <li>Subskrypcję można anulować w <strong>Ustawieniach → Apple ID → Subskrypcje</strong></li>
+                <li>Niewykorzystana część bezpłatnego okresu próbnego (jeśli dotyczy) przepada po zakupie subskrypcji</li>
+            </ul>
+            <p>Nie mamy dostępu do danych płatniczych użytkownika. Wszystkie transakcje są obsługiwane bezpośrednio przez Apple.</p>
 
-            <h2>6. Prawa użytkownika</h2>
+            <h2>7. Prawa użytkownika</h2>
             <p>Użytkownik ma pełną kontrolę nad swoimi danymi:</p>
             <ul>
                 <li>Może w dowolnym momencie usunąć wszystkie dane, odinstalowując aplikację</li>
                 <li>Może eksportować swoje dane za pomocą funkcji kopii zapasowej</li>
                 <li>Może usuwać poszczególne projekty, zdjęcia i kalkulacje bezpośrednio w aplikacji</li>
+                <li>Może anulować subskrypcję Premium w dowolnym momencie</li>
             </ul>
 
-            <h2>7. Bezpieczeństwo</h2>
-            <p>Dane są chronione przez mechanizmy bezpieczeństwa systemu iOS, w tym szyfrowanie urządzenia i sandboxing aplikacji. Nie przesyłamy danych przez internet.</p>
+            <h2>8. Bezpieczeństwo</h2>
+            <p>Dane lokalne są chronione przez mechanizmy bezpieczeństwa systemu iOS, w tym szyfrowanie urządzenia i sandboxing aplikacji. Komunikacja z serwerem AI odbywa się przez szyfrowane połączenie HTTPS.</p>
 
-            <h2>8. Zmiany w polityce</h2>
+            <h2>9. Zmiany w polityce</h2>
             <p>Zastrzegamy sobie prawo do aktualizacji niniejszej Polityki Prywatności. O wszelkich istotnych zmianach poinformujemy poprzez aktualizację aplikacji.</p>
 
-            <h2>9. Kontakt</h2>
+            <h2>10. Kontakt</h2>
             <p>W przypadku pytań dotyczących prywatności prosimy o kontakt za pośrednictwem strony wsparcia: <a href="support.html">Support</a>.</p>
         </div>
     </div>
     <div class="footer">
-        &copy; 2026 Kalkulator Remontów
+        &copy; 2026 AI Kalkulator Remontów
     </div>
 </body>
 </html>
